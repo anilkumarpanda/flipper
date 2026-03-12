@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+.env.*
+
+# Python
+backend/venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Data & logs
+backend/data/
+backend/logs/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+backend/=1.0.0
